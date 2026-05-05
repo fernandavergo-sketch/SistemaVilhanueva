@@ -2,6 +2,11 @@
 <project-private xmlns="http://www.netbeans.org/ns/project-private/1">
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
-        <group/>
+        <group>
+            <file>file:/C:/Users/u07001500135/Documents/SistemaVilhanuevaB/src/dao/DaoAbstract.java</file>
+            <file>file:/C:/Users/u07001500135/Documents/SistemaVilhanuevaB/src/dao/DaoMpvUsuarios.java</file>
+            <file>file:/C:/Users/u07001500135/Documents/SistemaVilhanuevaB/src/testes/JdbcSelect.java</file>
+            <file>file:/C:/Users/u07001500135/Documents/SistemaVilhanuevaB/src/testes/JdbcCrud.java</file>
+        </group>
     </open-files>
 </project-private>
